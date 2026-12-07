@@ -1,0 +1,398 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: url('5630939.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: #fff;
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* Navbar */
+header {
+  position: fixed;
+  width: 100%;
+  background: rgba(10, 10, 215, 0.2);
+  padding: 15px 50px;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.5);
+}
+
+header:hover {
+    opacity: 0;
+    transition: 0.5s;
+}
+
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo h2 {
+  font-family: 'Brush Script MT', cursive;
+  font-size: 2rem;
+  margin: 10px;
+  padding-left: 50px;
+  color: #ebe4e4;
+}
+
+.logo p {
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  letter-spacing: 5px;
+  margin: 0px;
+  color: #dcd7d7
+
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.content {
+  position: none;
+  max-width: 1500px;
+  text-align: left;
+}
+
+.intro {
+  margin-top: 150px;
+  font-size: 25px;
+}
+
+.topic {
+  font-size: 80px;
+  line-height: 1.2;
+  margin-bottom: 10px;
+  margin-top: 20px;
+  text-align: left;
+ 
+}
+
+.define {
+  font-size: 20px;
+  line-height: 1.5;
+  margin-bottom: 50px;
+  color: #ccc;
+  
+}
+
+.start {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: white;
+  font-size: 20px;
+  color: black;
+  cursor: pointer;
+  margin-bottom: 50px;
+ 
+}
+.start:hover{
+    background: black;
+    color:white;
+}
+
+
+.reviews {
+ display: flex;
+ text-align: center;
+ margin-right: 100px;
+ justify-content: space-between;
+  
+}
+.reviews_btn{
+  height: 50px;
+  padding: 5px 10px;
+  border-radius: 30px;
+  text-align: center;
+  background-color: #fff;
+  border: none;
+  transition: 3ms;
+}
+
+.reviews_btn a{
+  text-decoration: none;
+  color: black;
+}
+.reviews_btn:hover{
+  background-color: black;
+}
+.reviews_btn:hover{
+  color: white;
+}
+
+/* Sections */
+section {
+  min-height: auto;
+  padding: 60px 30px;
+  scroll-margin-top: 100px;
+  margin: 0px;
+  text-align: center;
+}
+/*about*/
+    .container {
+      max-width: 1200px;
+      margin: 50px auto;
+     background: rgba(10, 10, 215, 0.2);
+      padding: 50px;
+      border-radius: 5px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    }
+    .me {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    p {
+      line-height: 2;
+      text-align: left;
+    }
+   
+    .edu-item {
+      margin-bottom: 15px;
+      text-align: left;
+    }
+    .edu-item strong {
+      color: #fff;
+    }
+    .one {
+      display: block;
+      margin: 20px auto;
+      padding: 10px 20px;
+      background: #2a5298;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.3s ease;
+    }
+    
+    .one:hover {
+      background: #1e3c72;
+    }
+    .one{
+      display: none;
+    }
+ 
+
+/* Skills */
+  .box {
+      max-width: 1200px;
+      margin: 50px auto;
+      text-align: center;
+      background: rgba(10, 10, 215, 0.2);
+      padding: 50px;
+      border-radius: 5px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+      
+    }
+    h1 {
+      color: #fff;
+      padding-bottom: 50px;
+    }
+    .skill-card {
+      background: rgba(0,0,0,0.6);
+      border: 1px solid #fff;
+      border-radius: 10px;
+      margin: 20px 0;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+    .skill-card:hover {
+      transform: scale(1.05);
+      background: #021120a0;
+      color: #fbf9f9;
+    }
+    .skill-card img {
+      width: 60px;
+      height: 60px;
+      margin-bottom: 10px;
+    }
+    .skill-card h2 {
+      margin: 10px 0;
+    }
+
+
+/* Projects */
+   .bottle {
+      max-width: 1200px;
+      margin: 50px auto;
+      background: rgba(10, 10, 215, 0.2);
+      padding: 50px;
+      border-radius: 5px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+
+    }
+    h1 {
+      text-align: center;
+      color: #fff;
+      
+    }
+    .project {
+      color:#fff;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+   
+    p {
+      line-height: 1.6;
+      text-align: left;
+      
+    }
+    .list{
+        text-align: left;
+        line-height: 2;
+
+    }
+    
+    .show {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 16px;
+      background: #2a5298;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    .show:hover {
+      background: #1e3c72;
+    }
+    .hidden {
+      display: none;
+      
+    }
+
+/*contact*/
+.phone {
+      max-width: 700px;
+      margin: 50px auto;
+      background: rgba(10, 10, 215, 0.2);
+      padding: 50px;
+      border-radius: 5px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+      text-align: center;
+    }
+    h1 {
+      color: #fff;
+      margin-bottom: 30px;
+    }
+    .contact-card {
+      background: rgba(0,0,0,0.6);
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow:  0 0 15px rgba(0,0,0,0.5);
+    }
+    .contact-item {
+      margin: 20px 0;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+    .contact-item a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+    .contact-item a:hover {
+      color:#2a5298;
+    }
+    form {
+      margin-top: 25px;
+      text-align: left;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 6px;
+      border: none;
+      outline: none;
+    }
+    input[type="text"], input[type="email"] {
+      background: #2a2a2a;
+      color: #fff;
+    }
+    textarea {
+      background: #2a2a2a;
+      color: #fff;
+      resize: none;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      background: #fdfbf9;
+      color: #121212;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+    .btn:hover {
+      background: #2a5298;
+    }
+
+
+/* Mobile (default styles first) */
+body {
+  font-size: 24px;
+}
+/*mobile*/
+@media (max-width:480px){
+body{
+    font-size: 24px;
+    scroll-margin-top:100px;
+    text-align: center;
+
+}
+}
+/* Tablet */
+@media (min-width: 768px) {
+  body {
+    font-size: 16px;
+    scroll-margin-top: 100px;
+    
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  body {
+    font-size: 18px;
+    scroll-margin-top: 100px;
+  }
+}
+
+/* Large screens */
+@media (min-width: 1200px) {
+  body {
+    font-size: 20px;
+    scroll-margin-top: 100px;
+  }
+}

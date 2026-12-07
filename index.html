@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Anbarasan Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- logo and navbar -->
+<header>
+  <nav>
+    <div class="logo">
+    <h2>AnbarasanK</h2>
+    <p>FRONTEND & SQL DEVELOPER</p>
+  </div>
+  
+  </nav>
+</header>
+
+<!-- Home -->
+<section id="home" class="hero">
+ <div class="content">
+    <p class="intro">— I am Anbarasan K</p>
+    <h1 class="topic">Level Up Your<br>Performance</h1>
+
+    <p class="define">
+    <bolt>Motivated and detail-oriented Computer Science student specializing in IoT and Blockchain Technology, with strong problemsolving
+skills. Proficient in C programming, Linux, and software development fundamentals, with a passion for building
+efficient and innovative technology solutions.Strong adaptability, <br>quick learning ability, and commitment to continuous
+growth to contribute effectively in dynamic professional environments.</bolt> 
+    </p>
+
+    <button class="start"><strong>Hire Me→</strong></button>
+
+    <div class="reviews">
+      <p>⭐⭐⭐⭐⭐<br>100+ Positive reviews</p>
+      <button class="reviews_btn">
+        <a href="C:\Users\Anbarasan\OneDrive\Desktop\anbu_resume\anbarasan_resume.pdf" download class="resume_cv"><strong>Download CV</strong></a>
+      </button>
+     
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about">
+ <div class="container">
+    <h1 class="me">About Me</h1>
+    <p>
+  Hi, I'm Anbarasan K, a Computer Science graduate specializing in IoT, Cyber Security, and Blockchain Technology from Manakula Vinayagar Institute of Technology, Puducherry. I am passionate about developing innovative and efficient technology solutions that address real-world challenges.
+
+As a Frontend Developer, I have hands-on experience in HTML, CSS, JavaScript, React.js, C Programming, Linux, and UI/UX Design. I enjoy creating responsive, user-friendly web applications and designing intuitive digital experiences.
+
+I am eager to apply my technical knowledge, problem-solving abilities, and creative mindset to contribute to impactful projects while continuously learning and growing in the field of software development and emerging technologies.
+    </p>
+    <button class="show" onclick="toggleDetails('delete')">Show Details</button>
+    <div id="delete" class="hidden">
+     
+         <h2 class="me">Education</h2>
+      <div class="edu-item">
+        <strong>B.Tech in IoT & Cyber Security (Blockchain)</strong><br>
+        Manakula Vinayagar Institute of Technology, Puducherry<br>
+        Compeleted- (2020 - 2026) | CGPA: 7.80
+      </div>
+      <div class="edu-item">
+        <strong>Higher Secondary</strong><br>
+        Prof. Annoussamy Higher Secondary School, Bahour<br>
+        Percentage: 62.83%
+      </div>
+      <div class="edu-item">
+        <strong>SSLC</strong><br>
+        Our Lady of Victory Higher Secondary School, Bahour<br>
+        Percentage: 74.4%
+      </div>
+
+
+      <h2>Achievements</h2>
+      <p>✔ Solved 500+ programming challenges on CodeChef and Skillrack.</p>
+      <p>✔ Designed an e-commerce mobile app UI/UX using Figma.</p>
+      <p>✔ Completed a UI & UX Design course on Udemy.</p>
+    </div>
+  </div>
+
+ 
+
+<!-- Skills -->
+<section id="skills">
+<div class="box">
+    <h1>My Skills</h1>
+
+   
+    <div class="skill-card" onclick="goToCourse('html')">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="HTML Logo">
+      <h2>HTML</h2>
+      <p>Structured web content with semantic markup.</p>
+    </div>
+
+   
+    <div class="skill-card" onclick="goToCourse('css')">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg" alt="CSS Logo">
+      <h2>CSS</h2>
+      <p>Responsive layouts and modern styling.</p>
+    </div>
+
+   
+    <div class="skill-card" onclick="goToCourse('javascript')">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" alt="JavaScript Logo">
+      <h2>JavaScript</h2>
+      <p>Interactive and dynamic web applications.</p>
+    </div>
+
+   <div class="skill-card" onclick="goToCourse('cprogram')">
+  <img src="cprogram.png" alt="C Programming Logo">
+  <h2>C Programming</h2>
+  <p>Efficient coding and problem-solving with low-level programming.</p>
+</div>
+
+ <div class="skill-card" onclick="goToCourse('My SQL')">
+  <img src="C:\Users\Anbarasan\OneDrive\Desktop\anbu_resume\sql image.avif" alt="My SQL Logo">
+  <h2>MY SQL</h2>
+  <p>MySQL is a free, open-source Relational Database Management System (RDBMS).</p>
+</div>
+
+ <div class="skill-card" onclick="goToCourse('Excel')">
+  <img src="C:\Users\Anbarasan\OneDrive\Desktop\anbu_resume\images.jpeg" alt="Excel Logo">
+  <h2>Excel</h2>
+  <p>A spreadsheet program developed by Microsoft for organizing, calculating, and analyzing data in grids of rows and columns.</p>
+</div>
+
+<div class="skill-card" onclick="goToCourse('Power bi')">
+  <img src="C:\Users\Anbarasan\OneDrive\Desktop\anbu_resume\Microsoft-Power-BI-Symbol.png" alt="power bi Logo">
+  <h2>Power BI</h2>
+  <p>A business intelligence and data visualization platform</p>
+</div>
+
+
+<div class="skill-card" onclick="goToCourse('uiux')">
+  <img src="figmalogo.png" alt="UI/UX Design Logo">
+  <h2>UI & UX Design</h2>
+  <p>Creating intuitive, user-centered interfaces and experiences.</p>
+</div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+   <div class="bottle">
+    <h1>My Projects</h1>
+
+    <div class="project">
+      <h2>Traffic Monitoring System</h2>
+      <p>
+        Designed and implemented a traffic monitoring system for hill stations and hairpin bends 
+        using C programming, Arduino, and ultrasonic sensors to enhance safety and efficiency.
+      </p>
+      <button class="show" onclick="toggleDetails('traffic')">Show Details</button>
+      <div id="traffic" class="hidden">
+        <p><ul class="list"><li><strong>Objective:</strong>
+    Designed and implemented a smart traffic monitoring system tailored for challenging terrains such as hill stations and hairpin bends, with the goal of enhancing road safety, reducing congestion, and improving vehicle flow efficiency.
+ 	Technology Stack: C programming, Arduino microcontroller, ultrasonic sensors, and real-time signal processing algorithms.</li>
+	    <li><strong>System Design:</strong>
+ 	Integrated ultrasonic sensors to detect vehicle presence, speed, and density with high accuracy.
+ 	Developed real-time algorithms in C to process sensor data, calculate traffic density, and predict congestion patterns.
+ 	Utilized Arduino for hardware integration, sensor interfacing, and signal transmission to display units or alert systems.</li>
+ 	    <li><strong>Features & Functionality:</strong><br>
+ 	<strong>1.Traffic Density Monitoring:</strong> Continuous measurement of vehicle count and spacing to identify congestion hotspots.
+ 	<br><strong>2.Vehicle Movement Tracking:</strong> Detection of vehicle flow direction and speed, enabling proactive traffic control.
+	<br><strong>3.Safety Alerts:</strong>
+    Triggered warnings for drivers approaching sharp bends or high-density zones, reducing accident risks.
+	<br><strong>4.Scalability:</strong> System designed to be modular, allowing deployment across multiple bends and junctions.
+	<li><strong>Innovation:</strong> Focused on terrain-specific challenges, such as limited visibility and sharp curves, where conventional traffic systems are less effective.</li>
+	<li><strong>Impact:</strong>
+	Enhanced road safety by providing early warnings and real-time traffic insights.
+ 	Improved traffic efficiency by reducing bottlenecks and enabling smoother vehicle flow.
+	Potential for integration with IoT platforms for centralized monitoring and remote data analytics.</li>
+	<li><strong>Future Scope:</strong>
+	Incorporation of machine learning models to predict traffic patterns based on historical data.
+	Integration with GPS and mobile applications for driver notifications.
+	Expansion to support solar-powered units for sustainable deployment in remote hill stations.</li></ul></p>
+      </div>
+    </div>
+
+    <div class="project">
+      <h2>ML-Based Cognitive Health Platform</h2>
+      <p>
+        Built a machine learning-driven platform to assess and monitor cognitive health using behavioral and physiological data.
+      </p>
+      <button class="show" onclick="toggleDetails('health')">Show Details</button>
+      <div id="health" class="hidden">
+        <p>
+          
+            <ul class="list"><li><strong>Objective:</strong> Designed and developed a machine learning–driven platform to assess, monitor, and support cognitive health by leveraging behavioral and physiological data streams. The system aims to detect early signs of cognitive decline and provide personalized care recommendations.</li>
+	<li><strong>Technology Stack:</strong> Python, TensorFlow/PyTorch, scikit-learn, data visualization libraries (Matplotlib, Plotly, Dash), and cloud-based deployment for scalability.</li>
+	<li><strong>System Design:</strong><br>
+	<strong>1.Data Acquisition:</strong> Collected multimodal data including reaction times, memory recall tasks, speech patterns, heart rate variability, and other physiological signals.<br>
+  <strong >2.Preprocessing & Feature Engineering:</strong> Implemented noise reduction, normalization, and feature extraction techniques to ensure high-quality inputs for ML models.<br>
+	<strong>3.Predictive Modeling:</strong> Developed supervised learning models (Random Forest, Gradient Boosting, Neural Networks) to classify cognitive health states and predict potential decline.<br>
+	<strong>4.Care Plans: </strong>Integrated recommendation algorithms that adapt care strategies based on individual patient profiles and risk levels.<br>
+	<li><strong>Features & Functionality:</strong><br>
+	<strong>1.Detection: </strong>Identifies subtle cognitive changes before they manifest as severe impairment.<br>
+	<strong>2. Monitoring: </strong>Continuous tracking of patient data with dynamic dashboards for healthcare professionals.<br>
+	<strong>3.Decision Support:</strong> Provides actionable insights and alerts to clinicians for timely interventions.<br>
+	<strong>Patient Engagement:</strong> Offers personalized feedback and cognitive exercises to patients via a user-friendly interface.<br>
+	<li><strong>Innovation:</strong>
+	Combined behavioral and physiological data for a holistic view of cognitive health.
+	Integrated real-time analytics and visualization to bridge the gap between raw data and clinical decision-making.
+	Designed with scalability and modularity, enabling integration with wearable devices and electronic health records (EHR).</li>
+	<li><strong>Impact:</strong>
+ 	Supports preventive healthcare by enabling early interventions.
+	Enhances clinical efficiency through automated monitoring and predictive insights.
+	Improves patient outcomes by tailoring care plans to individual needs.</li>
+	<li><strong>Future Scope:</strong>
+	Incorporation of deep learning models for advanced pattern recognition in speech and EEG data.
+	Integration with IoT-enabled wearable devices for continuous, non-invasive monitoring.
+	Expansion into telemedicine platforms, allowing remote cognitive assessments and care delivery.
+	Development of longitudinal analytics to track cognitive health trends over time.</li></ul>
+
+        </p>
+      </div>
+    </div>
+  </div>
+
+ 
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <div class="phone">
+    <h1>Contact Me</h1>
+    <div class="contact-card">
+      <div class="contact-item">📞 <a href="tel:+919597767541">+91 9597767541</a></div>
+      <div class="contact-item">📧 <a href="mailto:anbarasankrishnamurthy@gmail.com">anbarasankrishnamurthy@gmail.com</a></div>
+      <div class="contact-item">🔗 <a href="https://www.linkedin.com/in/anbarasan-k-889877258?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BnVX%2FBjp5Q7WUZS7%2FdjUuLg%3D%3D" target="_blank">LinkedIn</a></div>
+      
+      <form onsubmit="sendMessage(event)">
+        <input type="text" id="username" placeholder="Your Name" required>
+        <input type="email" id="useremail" placeholder="Your Email" required>
+        <textarea id="usermessage" rows="4" placeholder="Your Message"></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function sendMessage(event) {
+      event.preventDefault();
+      const name = document.getElementById("username").value;
+      const email = document.getElementById("useremail").value;
+      const message = document.getElementById("usermessage").value;
+
+      alert(`Thank you, ${name}! Your message has been sent.\nEmail: ${email}\nMessage: ${message}`);
+    }
+  </script>
+</section>
+
+<script src="anbu.js"></script>
+</body>
+</html>
